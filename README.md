@@ -1,2 +1,3 @@
-# arbre
-Page protégée
+# Page protégée
+
+Le contenu est chiffré.
